@@ -1,0 +1,169 @@
+[
+  {
+    "table": "Table 1",
+    "source": "paper.pdf#page=6",
+    "protocol": "Overall accuracy (%), no test-time voting; 25% point removal, 24 outliers and 64 surface-noise points.",
+    "cols": [
+      "backbone",
+      "method",
+      "trainable_M",
+      "GFLOPs",
+      "Noisy_ModelNet40_OA",
+      "Noisy_ShapeNet55_OA"
+    ],
+    "rows": [
+      [
+        "Point-MAE",
+        "full fine-tuning",
+        22.1,
+        4.8,
+        89.42,
+        88.13
+      ],
+      [
+        "Point-MAE",
+        "UPP",
+        1.4,
+        6.5,
+        92.95,
+        90.4
+      ],
+      [
+        "ReCon",
+        "full fine-tuning",
+        43.6,
+        5.3,
+        89.67,
+        89.01
+      ],
+      [
+        "ReCon",
+        "UPP",
+        1.4,
+        6.5,
+        91.69,
+        89.68
+      ],
+      [
+        "Point-FEMAE",
+        "full fine-tuning",
+        27.4,
+        5.0,
+        89.59,
+        88.63
+      ],
+      [
+        "Point-FEMAE",
+        "UPP",
+        1.4,
+        6.5,
+        91.94,
+        90.08
+      ]
+    ]
+  },
+  {
+    "table": "Table 2",
+    "source": "paper.pdf#page=7",
+    "protocol": "OBJ_ONLY on ScanObjectNN, inherent noise, 25% additional incompleteness. Overall accuracy (%).",
+    "cols": [
+      "backbone",
+      "method",
+      "trainable_M",
+      "OA"
+    ],
+    "rows": [
+      [
+        "Point-FEMAE",
+        "full fine-tuning",
+        27.4,
+        90.71
+      ],
+      [
+        "Point-FEMAE",
+        "UPP",
+        1.4,
+        91.39
+      ]
+    ]
+  },
+  {
+    "table": "Table 3",
+    "source": "paper.pdf#page=7",
+    "protocol": "Cumulative components on Noisy ModelNet40. Overall accuracy (%).",
+    "cols": [
+      "rectification",
+      "completion",
+      "shape_aware_unit",
+      "OA"
+    ],
+    "rows": [
+      [
+        false,
+        false,
+        false,
+        88.41
+      ],
+      [
+        true,
+        false,
+        false,
+        89.91
+      ],
+      [
+        true,
+        true,
+        false,
+        91.41
+      ],
+      [
+        true,
+        true,
+        true,
+        92.95
+      ]
+    ]
+  },
+  {
+    "table": "Supplementary Table 5",
+    "source": "supplement.pdf#page=1",
+    "protocol": "Noisy and incomplete ShapeNetPart. Mean IoU (%) averaged by class or by instance.",
+    "cols": [
+      "backbone",
+      "method",
+      "trainable_M",
+      "class_mIoU",
+      "instance_mIoU"
+    ],
+    "rows": [
+      [
+        "Point-MAE",
+        "full fine-tuning",
+        27.06,
+        83.3,
+        85.6
+      ],
+      [
+        "Point-MAE",
+        "UPP",
+        6.43,
+        82.2,
+        84.4
+      ],
+      [
+        "Point-FEMAE",
+        "full fine-tuning",
+        27.06,
+        83.5,
+        85.9
+      ],
+      [
+        "Point-FEMAE",
+        "UPP",
+        6.43,
+        82.5,
+        84.8
+      ]
+    ]
+  }
+]

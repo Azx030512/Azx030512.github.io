@@ -1,0 +1,5 @@
+backbone,method,trainable_M,class_mIoU,instance_mIoU
+Point-MAE,full fine-tuning,27.06,83.3,85.6
+Point-MAE,UPP,6.43,82.2,84.4
+Point-FEMAE,full fine-tuning,27.06,83.5,85.9
+Point-FEMAE,UPP,6.43,82.5,84.8

@@ -1,0 +1,223 @@
+{
+  "f1": {
+    "label": "Figure 1",
+    "title": "Enhancement followed by analysis, and unified point-level prompting",
+    "image": "assets/paper/f1.png",
+    "source": "paper.pdf#page=1",
+    "pdf_page": 1,
+    "bbox_pt": [
+      314,
+      210,
+      555,
+      482
+    ],
+    "width": 844,
+    "height": 952,
+    "sha256": "f3632671b12395c61f5e719e30177c29e17348d75d403d849bbd819002b3d7e7",
+    "pdf_text": "(a) Ensemble Paradigm\n\n                    Denoise                                      Analysis\n                  Model                                 Model\n                                          Denoised Point Cloud\n\n\n                                                      Composed Point Cloud\n  Noisy and Incomplete   Completion\n       Point Cloud       Model                                                                  chairplanecarbed\n                                       Completed Point Cloud                 Downstream Task\n (b) UPP (Ours)\n                       Completion                             Completion\n                       Prompter                             Prompt\n\n\n                                            Robust\n                                            Unified Model\n                                                                                                                  chairplanecarbed\n  Noisy      and Incomplete                          Prompted Point Cloud                              Downstream Task       Point           Cloud\n\n                           Rectification                                  Rectification\n                       Prompter                                  Vector\n\n\nFigure 1.  Comparison between (a) the conventional ensemble\nparadigm utilizing dedicated models and (b) our proposed uni-\nfied point-level prompting framework. By reformulating denois-\ning and completion tasks as prompting mechanisms tailored for\ndownstream tasks, our approach effectively preserves critical geo-\nmetric features essential for robust point cloud analysis."
+  },
+  "f2": {
+    "label": "Figure 2",
+    "title": "The UPP pipeline",
+    "image": "assets/paper/f2.png",
+    "source": "paper.pdf#page=3",
+    "pdf_page": 3,
+    "bbox_pt": [
+      56,
+      67,
+      556,
+      315
+    ],
+    "width": 1750,
+    "height": 869,
+    "sha256": "0497a205bd510481b6dd6e3cbbb3f2bf4b55bcc0cfb9f3adb82c931d21ed1e2e",
+    "pdf_text": "Prompts                               Rectified and Completed                                                         Point Cloud\n                                                                         Path 3              Encode\n\n              Tokens\n                             Rectified Point Cloud                                                                                                                                               SA-Unit                                    SA-Unit                                Transformer                         SA-Unit                                                    Transformer                                       Downstream\n                                                                        Path 2\n                                                              Decoder                                                                                                                Block                                               Block                Head                                                                   +                                                                                                                                             Transformer              SA-Unit                        Transformer              SA-Unit\n                            MLP\n                                                                              Pos. Embed.                                                      KNN   Spatial Interpolation                       Dense Points                                                                                                             Block                          Block\n Noisy and Incomplete                                                  Predicted\n      Point Cloud            Spatial                                     Center     Path 1\n                            Interpolation                                                                  Coarse Pred.                                                                                                                                                                                                                                                                       SA-Unit                                                                                             Attention                            MLP\n                         Coarse Points                                                                                                                                                                                                                                                                         Layer           assign\n                                    Completion Prompter                                                                                      Adapter\n                                                                                                                                      Shape-Aware Attention\n                  Rectification Prompter                                                            Shape-Aware Unit\n\nFigure 2. Our UPP pipeline processes noisy and incomplete point clouds in a unified paradigm. The input point cloud first passes\nthrough shallow blocks to extract features for the Rectification Prompter, adjusting noisy points. Then the rectified point cloud progresses\nthrough deeper blocks, where the Completion Prompter predicts missing regions to generate a more complete and representative shape.\nFinally, features from the enhanced point cloud are aggregated across all blocks to facilitate downstream analysis. Note that we freeze the\nbackbone weights and insert a Shape-Aware Unit (SA-Unit) in each block to efficiently capture essential geometric information, addressing\nthe distinct requirements of both the Rectification and Completion Prompters."
+  },
+  "f3": {
+    "label": "Figure 3",
+    "title": "Robustness as the outlier count increases",
+    "image": "assets/paper/f3.png",
+    "source": "paper.pdf#page=7",
+    "pdf_page": 7,
+    "bbox_pt": [
+      314,
+      70,
+      555,
+      253
+    ],
+    "width": 844,
+    "height": 641,
+    "sha256": "60aea89fdc53bd281c8449cd10fdcc7616aed6e4314db5ed336a136710dbce9c",
+    "pdf_text": "95.0\n             93.8\n             93.2                    93.0\n    92.0  92.9                                92.4\n                                      91.1                            91.8\n                                                                       90.9\n    89.0(%)                      90.1              89.4\n                                         88.1                87.2\n    86.0\n                                                 85.8              85.0 Accuracy 83.0      UPP (Ours)\n                                                              82.9\n            DAPT\n                                                                                    80.1    80.0       Point-MAE\n\n                                                                                           77.4\n    77.0\n          0.4%    1.0%    2.0%    3.0%    4.0%    8.0%\n              Outlier Noise Number / Input Resolution\n\nFigure 3. Robustness of our method UPP and other methods [26,\n44] under different outlier noise points number."
+  },
+  "f4": {
+    "label": "Figure 4",
+    "title": "Effects of noise and incompleteness",
+    "image": "assets/paper/f4.png",
+    "source": "paper.pdf#page=8",
+    "pdf_page": 8,
+    "bbox_pt": [
+      56,
+      69,
+      297,
+      242
+    ],
+    "width": 844,
+    "height": 606,
+    "sha256": "867ac511c70eecbdbe2d9482a8940d990fe75f2e439cb51217f4b461e498db6f",
+    "pdf_text": "94.0              93.8\n  (%) 93.5                           93.3                                                 93.0\n      93.0                    92.5\n      92.5\n      92.0       Accuracy\n      91.5\n                                 90.5\n        UPP (Ours)\n         Point-MAE                             89.4\n           Incompleteness\n            Outlier Noise\n           Surface Noise\n\n\n\nFigure 4. Impairment of model performance by different forms of\npoint cloud noise or incompleteness."
+  },
+  "f5": {
+    "label": "Figure 5",
+    "title": "Rectification and completion on Noisy ModelNet40",
+    "image": "assets/paper/f5.png",
+    "source": "paper.pdf#page=8",
+    "pdf_page": 8,
+    "bbox_pt": [
+      314,
+      68,
+      555,
+      382
+    ],
+    "width": 844,
+    "height": 1099,
+    "sha256": "f810d99385edf984417272f7531733bcd9ec0896d1d7a93c76aab67df1e60681",
+    "pdf_text": "Ground Truth    Raw Point Cloud   Rectification Prompted Completion Prompted\n                                            Point Cloud            Point Cloud\n\nFigure 5. Visualization of Noisy ModelNet40 dataset. Our Recti-\nfication Prompter and Completion Prompter explicitly prompt the\nanalysis at point levels."
+  },
+  "t1": {
+    "label": "Table 1",
+    "title": "Classification on Noisy ModelNet40 and Noisy ShapeNet55",
+    "image": "assets/paper/t1.png",
+    "source": "paper.pdf#page=6",
+    "pdf_page": 6,
+    "bbox_pt": [
+      56,
+      69,
+      555,
+      465
+    ],
+    "width": 1747,
+    "height": 1387,
+    "sha256": "f63f6ef03031cc823c52e553b7194f4f5296ccf4da2f060b089fab539c17442c",
+    "pdf_text": "Classification Acc.(%) ↑\n     Method                        Reference    Param. (M) ↓  FLOPs (G) ↓\n                                                                           Noisy ModelNet40   Noisy ShapeNet55\n                                                       Full Fine-Tuning (FFT)\n      PointNet†[27]             CVPR 17         3.5             0.9             74.56               71.43\n      PointASNL†[36]           CVPR 20         4.2             3.4             85.67               83.42\n      PointMLP†[25]              ICLR 22         13.2            2.0             87.88               86.72\n      Point-BERT†[39]          CVPR 22        22.1            4.8             88.25               87.05\n      Point-MAE†[26]           ECCV 22        22.1            4.8             89.42               88.13\n     ACT†[7]                  ICLR 23         22.1            4.8             87.24               87.39\n      ReCon†[28]              ICML 23        43.6            5.3             89.67               89.01\n      PointGPT-S†[4]              NeurIPS 23       19.5            6.1             87.48               86.35\n      Point-FEMAE†[41]          AAAI 24        27.4            5.0             89.59               88.63\n     PCP-MAE†[43]              NeurIPS 24       22.1            4.8             88.21               88.24\n                                               Parameter-Efficient Fine-Tuning (PEFT)\n      Point-MAE†[26] (baseline)    ECCV 22    22.1 (100%)        4.8             89.42               88.13\n        +Point-PEFT†[32]         AAAI 24      0.7 (3.2%)         7.0             87.52 (-1.90)         86.01 (-2.12)\n       +DAPT†[44]            CVPR 24      1.1 (5.0%)         5.0             86.43 (-2.99)         86.33 (-1.80)\n      +UPP (Ours)                 This Paper     1.4 (6.3%)         6.5             92.95 (+3.53)         90.40 (+2.27)\n      ReCon†[28] (baseline)        ICML 23     43.6 (100%)        5.3             89.67               89.01\n        +Point-PEFT†[32]         AAAI 24      0.7 (1.6%)         7.0             88.21 (-1.46)         87.08  (-1.93)\n       +DAPT†[44]            CVPR 24      1.1 (2.5%)         5.0             88.41 (-1.26)         86.63 (-2.38)\n      +UPP (Ours)                 This Paper     1.4 (3.2%)         6.5             91.69 (+2.02)         89.68 (+0.67)\n      Point-FEMAE†[41] (baseline)   AAAI 24     27.4 (100%)        5.0             89.59               88.63\n        +Point-PEFT†[32]         AAAI 24      0.7 (2.6%)         7.0             87.60 (-1.99)         85.16 (-3.47)\n       +DAPT†[44]            CVPR 24      1.1 (4.0%)         5.0             86.59 (-3.00)         83.45 (-5.18)\n      +UPP (Ours)                 This Paper     1.4 (5.1%)         6.5             91.94 (+2.35)         90.08 (+1.45)\n\nTable 1. Classification on Noisy ModelNet40 [34] and Noisy ShapeNet55 [3], including the trainable parameter numbers (Param), compu-\ntational cost (FLOPs), and overall accuracy. † denotes reproduced results using official code. Point cloud classification accuracy without\nvoting is reported."
+  },
+  "t2": {
+    "label": "Table 2",
+    "title": "Classification on incomplete ScanObjectNN",
+    "image": "assets/paper/t2.png",
+    "source": "paper.pdf#page=7",
+    "pdf_page": 7,
+    "bbox_pt": [
+      56,
+      69,
+      297,
+      237
+    ],
+    "width": 844,
+    "height": 589,
+    "sha256": "ae0d0c898f10701a5a012d81b0f475423bbd333ba4fac2817018d71c11e0f87d",
+    "pdf_text": "Method               Reference   Param.(M)  Acc.(%)\n   Point-MAE†[26]    ECCV 22      22.1      88.12\n   ReCon†[28]        ICML 23      43.6      90.36\n  Point-FEMAE†[41]   AAAI 24      27.4      90.71\n  PCP-MAE†[41]      NeurIPS 24     22.1      88.98\n  Point-FEMAE†[41]   AAAI 24      27.4      90.71\n     +IDPT†[40]       ICCV 23       1.7       88.64\n     +Point-PEFT†[32]  AAAI 24       0.7       89.16\n    +DAPT†[44]     CVPR 24       1.1       89.67\n    +UPP (Ours)       This Paper      1.4       91.39\n\nTable 2. Experiments on real-world dataset ScanObjectNN [33]\nwith incompleteness and inherent noise."
+  },
+  "t3": {
+    "label": "Table 3",
+    "title": "Component ablations",
+    "image": "assets/paper/t3.png",
+    "source": "paper.pdf#page=7",
+    "pdf_page": 7,
+    "bbox_pt": [
+      56,
+      245,
+      297,
+      331
+    ],
+    "width": 844,
+    "height": 302,
+    "sha256": "df8f5e031d3cdb9836d0bd755383c811ac6d588bd3fe9a127f06030188d9a327",
+    "pdf_text": "Base   Rect. Promp.  Compl. Promp.   SA-Unit   Acc.(%)\n ✓             -                   -                  -        88.41\n ✓     ✓                  -                  -        89.91\n ✓     ✓       ✓                 -        91.41\n ✓     ✓       ✓      ✓       92.95\n\nTable 3. Ablation on effects of each component in our paradigm."
+  },
+  "t4": {
+    "label": "Table 4",
+    "title": "Training settings for classification and segmentation",
+    "image": "assets/paper/t4.png",
+    "source": "supplement.pdf#page=1",
+    "pdf_page": 1,
+    "bbox_pt": [
+      314,
+      122,
+      555,
+      350
+    ],
+    "width": 844,
+    "height": 798,
+    "sha256": "f039f7fc3d77b1f192f8da04337ea287f76cc54f81866cc68eb53a91b9e56cc6",
+    "pdf_text": "Task                     Classification   Segmentation\n\n    Optimizer          AdamW     AdamW\n    Learning rate             0.0005         0.0002\n    Weight decay               0.05            0.05\n     Scheduler                  cosine          cosine\n     Training epochs           300           300\n    Warmup epochs            10            10\n    Batch size                32            32\n     Outliers number           24            24\n     Surface noise number       64            64\n    Shape missing rate       25%        25%\n     Points number            1024          2048\n     Patches number            64           128\n     Patch size                 32            32\n\n\nTable 4. Training details for downstream classification and seg-\nmentation tasks in noise condition."
+  },
+  "t5": {
+    "label": "Table 5",
+    "title": "Part segmentation on noisy and incomplete ShapeNetPart",
+    "image": "assets/paper/t5.png",
+    "source": "supplement.pdf#page=1",
+    "pdf_page": 1,
+    "bbox_pt": [
+      314,
+      357,
+      555,
+      523
+    ],
+    "width": 844,
+    "height": 582,
+    "sha256": "16cb1291ebd8474f955c0f039d547f207b8bee39cd98aa1e670d90f6c1d2618b",
+    "pdf_text": "Method           Param.(M) Cls. mIoU(%) Inst. mIoU(%)\n\n Point-MAE[26]       27.06        83.3          85.6\n\n   +Point-PEFT[40]    5.62         80.5          83.1\n\n  +DAPT[44]         5.65         80.9          83.7\n\n  +UPP (Ours)        6.43         82.2          84.4\n\n Point-FEMAE[41]     27.06        83.5          85.9\n\n   +Point-PEFT[40]    5.62         80.7          83.9\n\n  +DAPT[44]         5.65         81.3          84.1\n\n  +UPP (Ours)        6.43         82.5          84.8\n\nTable 5.  Point cloud part segmentation experiment results on\nShapeNetPart [37] dataset under noisy and incomplete setting."
+  },
+  "t6": {
+    "label": "Table 6",
+    "title": "Classification on clean ModelNet40 using the Shape-Aware Unit",
+    "image": "assets/paper/t6.png",
+    "source": "supplement.pdf#page=2",
+    "pdf_page": 2,
+    "bbox_pt": [
+      56,
+      70,
+      297,
+      250
+    ],
+    "width": 844,
+    "height": 630,
+    "sha256": "87320b03cd7d2902dda0bb475c3dc4c3984c874633a0af12a5c2ce3d959ccd6c",
+    "pdf_text": "Method             Reference   Param.(M)  Acc.(%)\n    Point-FEMAE[26]  AAAI 24      27.4       94.0\n    Linear Probing              -           0.3        91.9\n    VPT[13]        ECCV 22       0.4        92.6\n    Adapter[5]        NeurIPS 22      0.9        92.4\n    LoRA[12]         ICLR 22       0.9        92.3\n    IDPT[40]        ICCV 23       1.7        93.4\n    Point-PEFT[32]    AAAI 24       0.7        94.0\n   DAPT[44]       CVPR 24       1.1        93.2\n    SA-Unit (Ours)     This Paper      0.6        94.2\n\nTable 6. Comparison with other PEFT methods on clean Mod-\nelNet40 [34] dataset. Our method only utilizes the PEFT module,\nShape-Aware Unit (SA-Unit). Classification accuracy without vot-\ning is reported. All methods adopt Point-FEMAE as the backbone."
+  },
+  "t7": {
+    "label": "Table 7",
+    "title": "Ordering of rectification and completion",
+    "image": "assets/paper/t7.png",
+    "source": "supplement.pdf#page=2",
+    "pdf_page": 2,
+    "bbox_pt": [
+      314,
+      69,
+      555,
+      148
+    ],
+    "width": 844,
+    "height": 277,
+    "sha256": "abb251132d0a95897902471ffe1be8c6e50a70d5ce329aacf7dd0e6a6a775efb",
+    "pdf_text": "Concurrently   Complete First   Rectify First   Acc.(%)\n   ✓                   -                    -          90.76\n       -        ✓                   -          91.18\n       -                    -        ✓         92.95\n\n     Table 7. Abaltion on point-level prompting order."
+  },
+  "t8": {
+    "label": "Table 8",
+    "title": "Parameters of individual components",
+    "image": "assets/paper/t8.png",
+    "source": "supplement.pdf#page=2",
+    "pdf_page": 2,
+    "bbox_pt": [
+      314,
+      170,
+      555,
+      234
+    ],
+    "width": 844,
+    "height": 224,
+    "sha256": "498ebf33af11fde552fd86d23964146dba86ffbebb381d37d9f10b07a058c19a",
+    "pdf_text": "Rect. Prompter   Compl. Prompter   Shape-Aware Unit\n\n   0.148M         0.370M          0.028M\n\n\n   Table 8. Parameters of each component in our UPP."
+  }
+}

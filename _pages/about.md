@@ -63,7 +63,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zhenyu Cui, Xu Zou, Jiahuan Zhou†
 
-  [**Paper**](https://arxiv.org/abs/2611.11964) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/3R-Adapter) &nbsp; [**Project**](https://pku-ov3-lab.github.io/3R-Adapter/)
+  [**Paper**](https://arxiv.org/abs/2611.11964) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/3R-Adapter) &nbsp; [**Project**](https://azx030512.github.io/papers/3r-adapter/)
 
 - We propose a relation-centric parameter-efficient adaptation framework that retrieves cross-view evidence, rewires relational structures, and refines predictions for long-tail 3D reconstruction.
 
@@ -85,7 +85,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**\*, Zhenyu Cui\*, Yufei Guo\*, Wenwen Qiang, Lei Chen, Jiwen Lu, Jiahuan Zhou†
 
-  [**Paper**](https://ieeexplore.ieee.org/document/11676080/) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/GAPromptPlus) &nbsp; [**Project**](https://pku-ov3-lab.github.io/GAPromptPlus/) &nbsp; [**Datasets**](https://pku-ov3-lab.github.io/GAPromptPlus/#benchmarks)
+  [**Paper**](https://ieeexplore.ieee.org/document/11676080/) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/GAPromptPlus) &nbsp; [**Project**](https://azx030512.github.io/papers/gaprompt-plus/) &nbsp; [**Datasets**](https://azx030512.github.io/papers/gaprompt-plus/#benchmarks)
 
 - We propose a multi-granular geometry-aware prompting framework for parameter-efficient 3D adaptation, achieving state-of-the-art performance with less than 2% trainable parameters.
 
@@ -107,7 +107,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zhenyu Cui, Yuxin Peng, Jiahuan Zhou†
 
-  [**Paper**](https://arxiv.org/pdf/2507.18997) &nbsp; [**Code**](https://github.com/zhoujiahuan1991/ICCV2025-UPP) &nbsp;
+  [**Paper**](https://arxiv.org/pdf/2507.18997) &nbsp; [**Code**](https://github.com/zhoujiahuan1991/ICCV2025-UPP) &nbsp; [**Project**](https://azx030512.github.io/papers/upp/)
 
 - We propose a unified point-level prompting method that reformulates point cloud denoising and completion as a prompting mechanism, enabling robust analysis in a parameter-efficient manner.
 
@@ -129,7 +129,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zichen Liu, Jiahuan Zhou†
 
-  [**Paper**](https://arxiv.org/abs/2505.04121) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-VGP) &nbsp; [**Project**](https://pku-ov3-lab.github.io/ICML2025-VGP/)
+  [**Paper**](https://arxiv.org/abs/2505.04121) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-VGP) &nbsp; [**Project**](https://azx030512.github.io/papers/vgp/)
 
 - In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties.
 
@@ -151,7 +151,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zichen Liu, Yuanhang Lei, Zhenyu Cui, Xu Zou, Jiahuan Zhou†
 
-  [**Paper**](https://www.arxiv.org/abs/2505.04119) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt) &nbsp; [**Project**](https://pku-ov3-lab.github.io/ICML2025-GAPrompt/)
+  [**Paper**](https://www.arxiv.org/abs/2505.04119) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt) &nbsp; [**Project**](https://azx030512.github.io/papers/gaprompt/)
 
 - In this paper, we propose a novel Geometry-Aware Point Cloud Prompt (GAPrompt) that leverages geometric cues to enhance the adaptability of 3D vision models.
 

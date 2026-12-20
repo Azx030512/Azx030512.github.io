@@ -1,0 +1,6 @@
+# 3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model
+
+- Project: https://azx030512.github.io/papers/3r-adapter/
+- Paper: https://arxiv.org/abs/2611.11964
+- Code and experiment metadata: https://github.com/PKU-OV3-LAB/3R-Adapter
+- BibTeX: https://azx030512.github.io/papers/3r-adapter/citation.bib

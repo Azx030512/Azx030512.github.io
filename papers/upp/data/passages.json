@@ -1,0 +1,17 @@
+[
+  {
+    "section": "Rectification Prompter",
+    "text": "To estimate noise levels per point and enable targeted rectification, we design a Rectification Prompter that effectively filters noise while preserving intricate geometric features essential for analysis.",
+    "source": "paper.pdf#page=3"
+  },
+  {
+    "section": "Completion Prompter",
+    "text": "Then the rectified point cloud progresses through deeper blocks, where the Completion Prompter predicts missing regions to generate a more complete and representative shape.",
+    "source": "paper.pdf#page=3"
+  },
+  {
+    "section": "Shape-Aware Unit",
+    "text": "This Shape-Aware Unit is incorporated into each transformer block while keeping the backbone weights frozen, ensuring that only our custom modules are trained during the adaptation process.",
+    "source": "paper.pdf#page=5"
+  }
+]

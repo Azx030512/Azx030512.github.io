@@ -1,0 +1,20 @@
+# UPP: Unified Point-Level Prompting for Robust Point Cloud Analysis
+
+Zixiang Ai, Zhenyu Cui, Yuxin Peng, Jiahuan Zhou. ICCV 2025, pp. 27359–27368.
+
+## Abstract
+
+Pre-trained point cloud analysis models have shown promising advancements in various downstream tasks, yet their effectiveness is typically suffering from low-quality point cloud (i.e., noise and incompleteness), which is a common issue in real scenarios due to casual object occlusions and unsatisfactory data collected by 3D sensors. To this end, existing methods focus on enhancing point cloud quality by developing dedicated denoising and completion models. However, due to the isolation between the point cloud enhancement and downstream tasks, these methods fail to work in various real-world domains. In addition, the conflicting objectives between denoising and completing tasks further limit the ensemble paradigm to preserve critical geometric features. To tackle the above challenges, we propose a unified point-level prompting method that reformulates point cloud denoising and completion as a prompting mechanism, enabling robust analysis in a parameter-efficient manner. We start by introducing a Rectification Prompter to adapt to noisy points through the predicted rectification vector prompts, effectively filtering noise while preserving intricate geometric features essential for accurate analysis. Sequentially, we further incorporate a Completion Prompter to generate auxiliary point prompts based on the rectified point clouds, facilitating their robustness and adaptability. Finally, a Shape-Aware Unit module is exploited to efficiently unify and capture the filtered geometric features for the downstream point cloud analysis. Extensive experiments on four datasets demonstrate the superiority and robustness of our method when handling noisy and incomplete point cloud data against existing state-of-the-art methods.
+
+## Resources
+
+- [Publication](https://openaccess.thecvf.com/content/ICCV2025/html/Ai_UPP_Unified_Point-Level_Prompting_for_Robust_Point_Cloud_Analysis_ICCV_2025_paper.html)
+- [DOI](https://doi.org/10.1109/ICCV51701.2025.02540)
+- [Code](https://github.com/PKU-OV3-LAB/ICCV2025-UPP)
+- [BibTeX](https://azx030512.github.io/papers/upp/citation.bib)
+- [Results with protocols](https://azx030512.github.io/papers/upp/data/results.json)
+- [Original figures and tables](https://azx030512.github.io/papers/upp/evidence.html)
+
+## Experimental scope
+
+No-voting classification on corrupted ModelNet40 and ShapeNet55 (Table 1); real ScanObjectNN OBJ_ONLY with additional missing points (Table 2); part segmentation on corrupted ShapeNetPart (supplementary Table 5). Full fine-tuning remains stronger on part segmentation than UPP. See the publication for comparisons under each protocol.

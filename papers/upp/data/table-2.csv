@@ -1,0 +1,3 @@
+backbone,method,trainable_M,OA
+Point-FEMAE,full fine-tuning,27.4,90.71
+Point-FEMAE,UPP,1.4,91.39

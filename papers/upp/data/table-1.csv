@@ -1,0 +1,7 @@
+backbone,method,trainable_M,GFLOPs,Noisy_ModelNet40_OA,Noisy_ShapeNet55_OA
+Point-MAE,full fine-tuning,22.1,4.8,89.42,88.13
+Point-MAE,UPP,1.4,6.5,92.95,90.4
+ReCon,full fine-tuning,43.6,5.3,89.67,89.01
+ReCon,UPP,1.4,6.5,91.69,89.68
+Point-FEMAE,full fine-tuning,27.4,5.0,89.59,88.63
+Point-FEMAE,UPP,1.4,6.5,91.94,90.08

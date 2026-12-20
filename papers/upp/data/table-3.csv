@@ -1,0 +1,5 @@
+rectification,completion,shape_aware_unit,OA
+False,False,False,88.41
+True,False,False,89.91
+True,True,False,91.41
+True,True,True,92.95
