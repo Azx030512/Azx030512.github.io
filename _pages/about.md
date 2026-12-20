@@ -85,7 +85,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**\*, Zhenyu Cui\*, Yufei Guo\*, Wenwen Qiang, Lei Chen, Jiwen Lu, Jiahuan Zhou†
 
-  [**Paper**](https://ieeexplore.ieee.org/document/11676080/) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/GAPromptPlus) &nbsp;
+  [**Paper**](https://ieeexplore.ieee.org/document/11676080/) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/GAPromptPlus) &nbsp; [**Project**](https://pku-ov3-lab.github.io/GAPromptPlus/) &nbsp; [**Datasets**](https://pku-ov3-lab.github.io/GAPromptPlus/#benchmarks)
 
 - We propose a multi-granular geometry-aware prompting framework for parameter-efficient 3D adaptation, achieving state-of-the-art performance with less than 2% trainable parameters.
 
@@ -129,7 +129,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zichen Liu, Jiahuan Zhou†
 
-  [**Paper**](https://arxiv.org/abs/2505.04121) &nbsp; [**Code**](https://github.com/zhoujiahuan1991/ICML2025-VGP) &nbsp;
+  [**Paper**](https://arxiv.org/abs/2505.04121) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-VGP) &nbsp; [**Project**](https://pku-ov3-lab.github.io/ICML2025-VGP/)
 
 - In this paper, we propose Vision Graph Prompting (VGP), a novel framework tailored for vision graph structures. Our core insight reveals that semantically connected components in the graph exhibit low-rank properties.
 
@@ -151,7 +151,7 @@ Previously, I was a research intern at the **State Key Laboratory of CAD&CG**, Z
 
   **Zixiang Ai**, Zichen Liu, Yuanhang Lei, Zhenyu Cui, Xu Zou, Jiahuan Zhou†
 
-  [**Paper**](https://www.arxiv.org/abs/2505.04119) &nbsp; [**Code**](https://github.com/zhoujiahuan1991/ICML2025-GAPrompt) &nbsp;
+  [**Paper**](https://www.arxiv.org/abs/2505.04119) &nbsp; [**Code**](https://github.com/PKU-OV3-LAB/ICML2025-GAPrompt) &nbsp; [**Project**](https://pku-ov3-lab.github.io/ICML2025-GAPrompt/)
 
 - In this paper, we propose a novel Geometry-Aware Point Cloud Prompt (GAPrompt) that leverages geometric cues to enhance the adaptability of 3D vision models.
 
