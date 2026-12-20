@@ -19,7 +19,7 @@
     "camera-pose-estimation",
     "neurips-2026"
   ],
-  "model_card": "MODEL_CARD.md",
+  "model_card": "https://github.com/PKU-OV3-LAB/3R-Adapter/blob/main/MODEL_CARD.md",
   "datasets": [],
   "related_work": [
     "https://github.com/PKU-OV3-LAB/ICML2025-VGP",
@@ -55,7 +55,7 @@
         44.41
       ]
     ],
-    "full_results": "results/public_results.json"
+    "full_results": "https://github.com/PKU-OV3-LAB/3R-Adapter/blob/main/results/public_results.json"
   },
   "weight_availability": "The [weight manifest](https://github.com/PKU-OV3-LAB/3R-Adapter/blob/main/results/release_weights.json) lists validation-selected files and hashes. It is not a download endpoint. The GitHub release assets are presentation/site material, not downstream weight files. [Base weights and training instructions](https://github.com/PKU-OV3-LAB/3R-Adapter#pretrained-weights) are available.",
   "hugging_face_model_card": "https://huggingface.co/zxAi/3R-Adapter"
