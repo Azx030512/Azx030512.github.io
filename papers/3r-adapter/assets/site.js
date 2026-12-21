@@ -1,4 +1,20 @@
 (() => {
+  const menuButton = document.querySelector(".menu-button");
+  const navLinks = document.querySelector(".nav-links");
+
+  menuButton?.addEventListener("click", () => {
+    const open = navLinks.classList.toggle("open");
+    menuButton.setAttribute("aria-expanded", String(open));
+    menuButton.textContent = open ? "Close" : "Menu";
+  });
+
+  navLinks?.addEventListener("click", (event) => {
+    if (!event.target.closest("a")) return;
+    navLinks.classList.remove("open");
+    menuButton?.setAttribute("aria-expanded", "false");
+    if (menuButton) menuButton.textContent = "Menu";
+  });
+
   document.querySelectorAll(".tab").forEach((tab) => {
     tab.addEventListener("click", () => {
       document.querySelectorAll(".tab").forEach((item) => {
