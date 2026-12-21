@@ -48,5 +48,7 @@
     "ScanObjectNN OBJ_ONLY",
     "ShapeNetPart"
   ],
-  "supplement": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Ai_UPP_Unified_Point-Level_ICCV_2025_supplemental.pdf"
+  "supplement": "https://openaccess.thecvf.com/content/ICCV2025/supplemental/Ai_UPP_Unified_Point-Level_ICCV_2025_supplemental.pdf",
+  "hugging_face_model_card": "https://huggingface.co/zxAi/UPP",
+  "hugging_face_papers": "https://huggingface.co/papers/2507.18997"
 }

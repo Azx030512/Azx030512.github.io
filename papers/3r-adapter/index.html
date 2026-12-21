@@ -9,6 +9,20 @@
 <meta content="#f7f8f5" name="theme-color"/>
 <link href="assets/motivation.png" rel="icon"/>
 <title>3R-Adapter | NeurIPS 2026 Spotlight</title>
+<meta name="citation_title" content="3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model"/>
+<meta name="citation_author" content="Ai, Zixiang"/>
+<meta name="citation_author" content="Cui, Zhenyu"/>
+<meta name="citation_author" content="Zou, Xu"/>
+<meta name="citation_author" content="Zhou, Jiahuan"/>
+<meta name="citation_date" content="2026/11/09"/>
+<meta name="citation_online_date" content="2026/11/09"/>
+<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2611.11964"/>
+<meta name="citation_arxiv_id" content="2611.11964"/>
+<meta name="citation_abstract" content="Feed-forward 3D reconstruction models have demonstrated strong generalization under large-scale pre-training, yet they struggle in long-tail scenarios such as low-light reconstruction, joint human-scene reconstruction, and test-time adaptation. We observe relational attention structure collapse, manifested as the failure of cross-view correspondences, as a primary cause of these limitations. While adaptation offers a practical way to bridge this gap, existing parameter-efficient fine-tuning (PEFT) approaches mainly perform channel-wise feature adjustment and lack mechanisms to explicitly adapt relational structures, leaving correspondence failures unresolved. In this work, we formulate adaptation of 3D reconstruction models as a problem of correspondence recovery under domain shift and propose 3R-Adapter, a PEFT paradigm for long-tail 3D reconstruction scenarios. Our method consists of three components: Deformable Retrieval for task-adaptive relation candidate retrieval, Relational Rewiring for reconstructing cross-view relational structures, and Consistency Refinement for injecting the rewired relations into stable predictions. Extensive experiments on low-light reconstruction, joint human-scene reconstruction, and test-time adaptation demonstrate that our approach significantly improves robustness over existing PEFT methods while maintaining efficient lightweight adaptation. Our code is released at https://github.com/PKU-OV3-LAB/3R-Adapter."/>
+<meta name="citation_conference_title" content="Advances in Neural Information Processing Systems"/>
+<meta name="citation_publication_date" content="2026"/>
+<meta name="citation_abstract_html_url" content="https://azx030512.github.io/papers/3r-adapter/#abstract"/>
+<meta name="citation_language" content="en"/>
 <style>
     @font-face {
       font-family: "Work Sans";
@@ -250,8 +264,6 @@
       gap: 16px;
       align-items: start;
       padding: 15px 0;
-      border-top: 1px solid var(--line);
-      border-bottom: 1px solid var(--line);
       text-align: left;
     }
     .tldr-label {
@@ -297,18 +309,14 @@
     .hero-visual {
       position: relative;
       padding: 24px 24px 0;
-      border: 1px solid var(--line);
-      border-bottom: 0;
       border-radius: 8px 8px 0 0;
       background: var(--surface);
-      box-shadow: var(--shadow);
     }
     .project-video {
       display: block;
       width: 100%;
       max-width: 1000px;
       margin: 0 auto;
-      border: 1px solid var(--line);
       border-radius: 8px;
       background: #000;
       aspect-ratio: 16 / 9;
@@ -318,15 +326,6 @@
       text-align: center;
       font-size: 14px;
       color: var(--muted);
-    }
-    .hero-visual::before {
-      position: absolute;
-      width: 170px;
-      height: 4px;
-      top: -1px;
-      left: calc(50% - 85px);
-      background: linear-gradient(90deg, var(--blue) 0 33%, var(--coral) 33% 66%, var(--green) 66%);
-      content: "";
     }
     .figure-trigger {
       width: 100%;
@@ -338,7 +337,6 @@
     .figure-trigger img { width: 100%; height: auto; }
     .band {
       padding: 96px 0;
-      border-top: 1px solid var(--line);
     }
     .band.white { background: var(--surface); }
     .band.dark {
@@ -377,9 +375,8 @@
     .story-grid {
       display: grid;
       grid-template-columns: repeat(3, 1fr);
-      gap: 1px;
-      border: 1px solid var(--line);
-      background: var(--line);
+      gap: 16px;
+      background: transparent;
     }
     .story-step {
       min-height: 245px;
@@ -401,7 +398,6 @@
     .paper-figure {
       margin: 42px 0 0;
       padding: 18px;
-      border: 1px solid var(--line);
       background: #fff;
     }
     figcaption {
@@ -425,7 +421,6 @@
     .insight-copy p { color: var(--muted); margin-bottom: 0; }
     .pipeline-wrap {
       padding: 22px;
-      border: 1px solid var(--line);
       background: white;
       border-radius: var(--radius);
     }
@@ -441,7 +436,6 @@
       grid-template-rows: 272px auto;
       min-width: 0;
       overflow: hidden;
-      border: 1px solid var(--line);
       border-radius: var(--radius);
       background: var(--surface);
     }
@@ -469,9 +463,8 @@
     .result-metrics {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
-      border: 1px solid var(--line);
-      background: var(--line);
-      gap: 1px;
+      background: transparent;
+      gap: 16px;
       margin-bottom: 46px;
     }
     .metric {
@@ -518,7 +511,6 @@
       display: none;
       min-height: 320px;
       padding: 18px;
-      border: 1px solid var(--line);
       background: var(--surface);
     }
     .result-panel.active { display: block; }
@@ -526,7 +518,6 @@
     .citation {
       padding: 94px 0;
       background: var(--surface);
-      border-top: 1px solid var(--line);
     }
     .citation-grid {
       display: grid;
@@ -542,7 +533,6 @@
       margin: 0;
       padding: 24px;
       overflow-x: auto;
-      border: 1px solid #cdd7d2;
       border-radius: var(--radius);
       background: white;
       color: #26332e;
@@ -567,7 +557,6 @@
     }
     footer {
       padding: 28px 0;
-      border-top: 1px solid var(--line);
       background: var(--surface);
       color: var(--muted);
       font-size: 13px;
@@ -682,8 +671,12 @@ html{scroll-padding-top:16px}
 @media(max-width:640px){.container,.footer-inner{width:var(--article)}.hero{padding-top:24px}.band{padding:26px 0}.tabs{max-width:100%}}
 
 @media(max-width:700px){.result-tabs{flex-wrap:wrap;overflow:visible}.tab{min-width:0;white-space:normal}.bib-wrap pre{padding-top:52px}}
+
+.paper-abstract{margin:24px 0 28px;text-align:left}
+.paper-abstract h2{margin:0 0 10px;font-size:21px;line-height:1.3}
+.paper-abstract p{margin:0 0 10px;font-size:17px;line-height:1.6}
 </style>
-<link href="https://azx030512.github.io/papers/3r-adapter/" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model", "url": "https://arxiv.org/abs/2611.11964", "sameAs": "https://github.com/PKU-OV3-LAB/3R-Adapter", "mainEntityOfPage": "https://azx030512.github.io/papers/3r-adapter/"}</script><link href="paper.json" rel="alternate" type="application/json"/><link href="llms.txt" rel="alternate" type="text/plain"/><link href="citation.bib" rel="alternate" type="application/x-bibtex"/></head>
+<link href="https://azx030512.github.io/papers/3r-adapter/" rel="canonical"/><script type="application/ld+json">{"@context": "https://schema.org", "@type": "ScholarlyArticle", "name": "3R-Adapter: Retrieval, Rewiring, and Refinement for Efficient Adaptation of 3D Reconstruction Model", "url": "https://arxiv.org/abs/2611.11964", "sameAs": "https://github.com/PKU-OV3-LAB/3R-Adapter", "mainEntityOfPage": "https://azx030512.github.io/papers/3r-adapter/", "author": [{"@type": "Person", "name": "Zixiang Ai"}, {"@type": "Person", "name": "Zhenyu Cui"}, {"@type": "Person", "name": "Xu Zou"}, {"@type": "Person", "name": "Jiahuan Zhou"}], "abstract": "Feed-forward 3D reconstruction models have demonstrated strong generalization under large-scale pre-training, yet they struggle in long-tail scenarios such as low-light reconstruction, joint human-scene reconstruction, and test-time adaptation. We observe relational attention structure collapse, manifested as the failure of cross-view correspondences, as a primary cause of these limitations. While adaptation offers a practical way to bridge this gap, existing parameter-efficient fine-tuning (PEFT) approaches mainly perform channel-wise feature adjustment and lack mechanisms to explicitly adapt relational structures, leaving correspondence failures unresolved. In this work, we formulate adaptation of 3D reconstruction models as a problem of correspondence recovery under domain shift and propose 3R-Adapter, a PEFT paradigm for long-tail 3D reconstruction scenarios. Our method consists of three components: Deformable Retrieval for task-adaptive relation candidate retrieval, Relational Rewiring for reconstructing cross-view relational structures, and Consistency Refinement for injecting the rewired relations into stable predictions. Extensive experiments on low-light reconstruction, joint human-scene reconstruction, and test-time adaptation demonstrate that our approach significantly improves robustness over existing PEFT methods while maintaining efficient lightweight adaptation. Our code is released at https://github.com/PKU-OV3-LAB/3R-Adapter.", "inLanguage": "en", "datePublished": "2026", "identifier": "arXiv:2611.11964", "isPartOf": {"@type": "CreativeWork", "name": "Advances in Neural Information Processing Systems"}, "encoding": {"@type": "MediaObject", "encodingFormat": "application/pdf", "contentUrl": "https://arxiv.org/pdf/2611.11964"}}</script><link href="paper.json" rel="alternate" type="application/json"/><link href="llms.txt" rel="alternate" type="text/plain"/><link href="citation.bib" rel="alternate" type="application/x-bibtex"/></head>
 <body>
 <a class="skip-link" href="#main">Skip to content</a>
 <main id="main">
@@ -712,6 +705,9 @@ html{scroll-padding-top:16px}
 <a class="button secondary" href="assets/spotlight-talk.html">Spotlight talk</a>
 </div>
 </div>
+<section aria-labelledby="abstract-title" class="paper-abstract" id="abstract"><h2 id="abstract-title">Abstract</h2>
+<p>Feed-forward 3D reconstruction models have demonstrated strong generalization under large-scale pre-training, yet they struggle in long-tail scenarios such as low-light reconstruction, joint human-scene reconstruction, and test-time adaptation. We observe relational attention structure collapse, manifested as the failure of cross-view correspondences, as a primary cause of these limitations. While adaptation offers a practical way to bridge this gap, existing parameter-efficient fine-tuning (PEFT) approaches mainly perform channel-wise feature adjustment and lack mechanisms to explicitly adapt relational structures, leaving correspondence failures unresolved.</p>
+<p>In this work, we formulate adaptation of 3D reconstruction models as a problem of correspondence recovery under domain shift and propose 3R-Adapter, a PEFT paradigm for long-tail 3D reconstruction scenarios. Our method consists of three components: Deformable Retrieval for task-adaptive relation candidate retrieval, Relational Rewiring for reconstructing cross-view relational structures, and Consistency Refinement for injecting the rewired relations into stable predictions. Extensive experiments on low-light reconstruction, joint human-scene reconstruction, and test-time adaptation demonstrate that our approach significantly improves robustness over existing PEFT methods while maintaining efficient lightweight adaptation. Our code is released at https://github.com/PKU-OV3-LAB/3R-Adapter.</p></section>
 <div class="hero-visual">
 <button aria-label="Enlarge the paper motivation figure" class="figure-trigger" data-image="assets/motivation.png" type="button">
 <img alt="The scaling bottleneck of 3D pre-training and the relation-centric 3R-Adapter paradigm" src="assets/motivation.png"/>
